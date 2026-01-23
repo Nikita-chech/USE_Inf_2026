@@ -4,7 +4,7 @@
 def f(x):
     dives = []
     i = 2
-    while i ** 2 < x:
+    while i ** 2 <= x:
         while x % i == 0:
             dives.append(i)
             x //= i
